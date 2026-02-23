@@ -1,16 +1,15 @@
-## Hi there 👋
+# Spencer Milne — Gameplay / Engine Programmer
 
-<!--
-**smilne36/Smilne36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build games and engines in C++ (SDL2/OpenGL/Vulkan) and ship playable prototypes on Itch.
 
-Here are some ideas to get you started:
+🔗 Itch: https://sm36.itch.io/  
+🔗 LinkedIn: https://www.linkedin.com/in/spencer-milne-6506b0264/  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured work (pinned below)
+- Eclipse Trials / Rogue Engine (C++ / SDL2 / OpenGL)
+- (Your best 2–5 repos)
+
+## What I focus on
+- Gameplay systems, AI/state machines, procedural generation
+- Rendering & performance-minded code
+- Debugging tools and clean pipelines
